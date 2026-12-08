@@ -1,4 +1,35 @@
 {
+  "notice": {
+    "active": true,
+    "level": "info",
+    "message": "A reminder that our Year 9–11 Prizegiving is taking place today, Wednesday 9 December at 10:00am in the school hall. Due to limited space, attendance is for prize winners and their whānau only. Prize winners and their whānau have already been sent an email with the details. We look forward to celebrating our students and their achievements!",
+    "link": {
+      "label": "",
+      "href": ""
+    },
+    "expires": "2026-12-08"
+  },
+  "baseUrl": "https://www.rosehillcollege.school.nz",
+  "web3formsKey": "3c8b7c5f-23a2-47f4-a37f-df556fd9ea6f",
+  "web3formsKeyGeneral": "3c8b7c5f-23a2-47f4-a37f-df556fd9ea6f",
+  "web3formsKeyEnrolment": "65f53f37-fd76-496a-b76a-b1610f9b2cce",
+  "web3formsKeyInternational": "",
+  "name": "Rosehill College",
+  "motto": "Mā tātau hangahanga ai te taiao hiranga",
+  "vision": "Together we create an environment for personal excellence",
+  "address": {
+    "physical": [
+      "5 Edinburgh Avenue",
+      "Rosehill",
+      "Papakura 2113",
+      "New Zealand"
+    ],
+    "postal": [
+      "PO Box 72 546",
+      "Papakura 2244",
+      "New Zealand"
+    ]
+  },
   "contact": {
     "phone": "+64 9 295 0661",
     "phoneHref": "tel:+6492950661",
@@ -7,6 +38,14 @@
     "attendanceEmail": "attendance@rosehillcollege.school.nz",
     "attendancePhone": "0800 722 929",
     "attendancePhoneHref": "tel:0800722929"
+  },
+  "external": {
+    "myRhc": "my-rhc.html",
+    "schoolApp": "https://rosehillcollege.bridge.school.nz/app",
+    "absencePortal": "https://tracking.rosehillcollege.school.nz/caregiver",
+    "adultEducation": "https://www.rosehilladultlearn.co.nz/",
+    "facebook": "https://www.facebook.com/rosehillcollegeofficial/",
+    "instagram": "https://www.instagram.com/rosehillcollegeofficial/"
   },
   "nav": [
     {
@@ -273,45 +312,6 @@
       "external": true
     }
   ],
-  "copyright": "© 2026 Rosehill College",
-  "vision": "Together we create an environment for personal excellence",
-  "name": "Rosehill College",
-  "external": {
-    "myRhc": "my-rhc.html",
-    "schoolApp": "https://rosehillcollege.bridge.school.nz/app",
-    "absencePortal": "https://tracking.rosehillcollege.school.nz/caregiver",
-    "adultEducation": "https://www.rosehilladultlearn.co.nz/",
-    "facebook": "https://www.facebook.com/rosehillcollegeofficial/",
-    "instagram": "https://www.instagram.com/rosehillcollegeofficial/"
-  },
-  "motto": "Mā tātau hangahanga ai te taiao hiranga",
-  "web3formsKey": "3c8b7c5f-23a2-47f4-a37f-df556fd9ea6f",
-  "address": {
-    "physical": [
-      "5 Edinburgh Avenue",
-      "Rosehill",
-      "Papakura 2113",
-      "New Zealand"
-    ],
-    "postal": [
-      "PO Box 72 546",
-      "Papakura 2244",
-      "New Zealand"
-    ]
-  },
-  "web3formsKeyEnrolment": "65f53f37-fd76-496a-b76a-b1610f9b2cce",
-  "notice": {
-    "active": true,
-    "level": "urgent",
-    "message": "All afternoon exams will be held at Papakura High School due to school closure (power outage). Please arrive there by 1:15pm. For those who need transport to Papakura High School, we will run school vans from Rosehill College at 1:15pm.",
-    "link": {
-      "label": "",
-      "href": ""
-    },
-    "expires": "2026-11-18"
-  },
-  "web3formsKeyGeneral": "3c8b7c5f-23a2-47f4-a37f-df556fd9ea6f",
-  "baseUrl": "https://www.rosehillcollege.school.nz",
   "footerLinks": [
     {
       "label": "Term Dates / School Calendar",
@@ -330,5 +330,5 @@
       "href": "contact-us.html"
     }
   ],
-  "web3formsKeyInternational": ""
+  "copyright": "© 2026 Rosehill College"
 }
