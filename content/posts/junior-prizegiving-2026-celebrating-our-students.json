@@ -2,70 +2,91 @@
   "title": "Junior Prizegiving 2026 – Celebrating Our Students",
   "date": "2026-12-09",
   "image": {
-    "src": "assets/img/jp-1.jpg"
+    "src": "assets/img/jp-1.avif",
+    "srcset": ""
   },
   "excerpt": "Celebrating our Junior Prizegiving award recipients and their achievements throughout 2026. Ka pai, koutou!",
   "body": "Congratulations to all our Junior Prizegiving award recipients!\n\nIt was great to celebrate your hard work, dedication and achievements throughout 2026. Well done to everyone who received an award. You should be proud of what you have achieved!\n\nKa pai, koutou! 🔥",
   "gallery": [
     {
-      "src": "assets/img/jp-1.jpg"
+      "src": "assets/img/jp-1.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-2.jpg"
+      "src": "assets/img/jp-2.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-3.jpg"
+      "src": "assets/img/jp-3.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-4.jpg"
+      "src": "assets/img/jp-4.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-5.jpg"
+      "src": "assets/img/jp-5.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-6.jpg"
+      "src": "assets/img/jp-6.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-7.jpg"
+      "src": "assets/img/jp-7.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-8.jpg"
+      "src": "assets/img/jp-8.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-9.jpg"
+      "src": "assets/img/jp-9.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-10.jpg"
+      "src": "assets/img/jp-10.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-11.jpg"
+      "src": "assets/img/jp-11.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-12.jpg"
+      "src": "assets/img/jp-12.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-13.jpg"
+      "src": "assets/img/jp-13.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-14.jpg"
+      "src": "assets/img/jp-14.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-15.jpg"
+      "src": "assets/img/jp-15.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-16.jpg"
+      "src": "assets/img/jp-16.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-17.jpg"
+      "src": "assets/img/jp-17.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-18.jpg"
+      "src": "assets/img/jp-18.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-19.jpg"
+      "src": "assets/img/jp-19.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/jp-20.jpg"
+      "src": "assets/img/jp-20.avif",
+      "srcset": ""
     }
   ]
 }
