@@ -1,0 +1,41 @@
+{
+  "title": "Welcome, Future RHC Students!",
+  "date": "2026-12-10",
+  "image": {
+    "src": "assets/img/td-10.jpg"
+  },
+  "excerpt": "A look at our incoming 2027 students getting to know Rosehill College ahead of next year.",
+  "body": "A glimpse of life at RHC for our incoming 2027 students!\n\nOur student leaders and teachers spent the day showing them around the school, playing games and helping them get familiar with their new surroundings.\n\nWe look forward to welcoming you back to Rosehill College next year. See you in 2027!",
+  "gallery": [
+    {
+      "src": "assets/img/td-1.jpg"
+    },
+    {
+      "src": "assets/img/td-2.jpg"
+    },
+    {
+      "src": "assets/img/td-3.jpg"
+    },
+    {
+      "src": "assets/img/td-4.jpg"
+    },
+    {
+      "src": "assets/img/td-5.jpg"
+    },
+    {
+      "src": "assets/img/td-6.jpg"
+    },
+    {
+      "src": "assets/img/td-7.jpg"
+    },
+    {
+      "src": "assets/img/td-8.jpg"
+    },
+    {
+      "src": "assets/img/td-9.jpg"
+    },
+    {
+      "src": "assets/img/td-10.jpg"
+    }
+  ]
+}
