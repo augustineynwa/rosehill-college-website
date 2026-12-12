@@ -2,40 +2,51 @@
   "title": "Celebrating Our M4 Graduates 🎓",
   "date": "2026-12-04",
   "image": {
-    "src": "assets/img/m4-1.jpg"
+    "src": "assets/img/m4-1.avif",
+    "srcset": ""
   },
   "excerpt": "A special graduation lunch to celebrate our M4 students and their achievements.",
   "body": "A special lunch to celebrate our M4 graduates! 🎓🎄\n\nCongratulations to all our students on reaching this milestone. We wish you all the best for the next chapter ahead. Enjoy the celebrations! 🎅",
   "gallery": [
     {
-      "src": "assets/img/m4-1.jpg"
+      "src": "assets/img/m4-1.avif",
+      "srcset": ""
     },
     {
-      "src": "assets/img/m4-2.jpg"
+      "src": "assets/img/m4-2.avif",
+      "srcset": "/assets/img/m4-2-rp-500.avif 500w, /assets/img/m4-2-rp-800.avif 800w, /assets/img/m4-2-rp-1080.avif 1080w, /assets/img/m4-2-rp-1600.avif 1600w, /assets/img/m4-2-rp-2200.avif 2200w, /assets/img/m4-2.avif 2560w"
     },
     {
-      "src": "assets/img/m4-3.jpg"
+      "src": "assets/img/m4-3.avif",
+      "srcset": "/assets/img/m4-3-rp-500.avif 500w, /assets/img/m4-3-rp-800.avif 800w, /assets/img/m4-3-rp-1080.avif 1080w, /assets/img/m4-3-rp-1600.avif 1600w, /assets/img/m4-3-rp-2200.avif 2200w, /assets/img/m4-3.avif 2560w"
     },
     {
-      "src": "assets/img/m4-4.jpg"
+      "src": "assets/img/m4-4.avif",
+      "srcset": "/assets/img/m4-4-rp-500.avif 500w, /assets/img/m4-4-rp-800.avif 800w, /assets/img/m4-4-rp-1080.avif 1080w, /assets/img/m4-4-rp-1600.avif 1600w, /assets/img/m4-4-rp-2200.avif 2200w, /assets/img/m4-4.avif 2560w"
     },
     {
-      "src": "assets/img/m4-5.jpg"
+      "src": "assets/img/m4-5.avif",
+      "srcset": "/assets/img/m4-5-rp-500.avif 500w, /assets/img/m4-5-rp-800.avif 800w, /assets/img/m4-5-rp-1080.avif 1080w, /assets/img/m4-5-rp-1600.avif 1600w, /assets/img/m4-5-rp-2200.avif 2200w, /assets/img/m4-5.avif 2560w"
     },
     {
-      "src": "assets/img/m4-6.jpg"
+      "src": "assets/img/m4-6.avif",
+      "srcset": "/assets/img/m4-6-rp-500.avif 500w, /assets/img/m4-6-rp-800.avif 800w, /assets/img/m4-6-rp-1080.avif 1080w, /assets/img/m4-6-rp-1600.avif 1600w, /assets/img/m4-6-rp-2200.avif 2200w, /assets/img/m4-6.avif 2560w"
     },
     {
-      "src": "assets/img/m4-7.jpg"
+      "src": "assets/img/m4-7.avif",
+      "srcset": "/assets/img/m4-7-rp-500.avif 500w, /assets/img/m4-7-rp-800.avif 800w, /assets/img/m4-7-rp-1080.avif 1080w, /assets/img/m4-7-rp-1600.avif 1600w, /assets/img/m4-7-rp-2200.avif 2200w, /assets/img/m4-7.avif 2560w"
     },
     {
-      "src": "assets/img/m4-8.jpg"
+      "src": "assets/img/m4-8.avif",
+      "srcset": "/assets/img/m4-8-rp-500.avif 500w, /assets/img/m4-8-rp-800.avif 800w, /assets/img/m4-8-rp-1080.avif 1080w, /assets/img/m4-8-rp-1600.avif 1600w, /assets/img/m4-8-rp-2200.avif 2200w, /assets/img/m4-8.avif 2560w"
     },
     {
-      "src": "assets/img/m4-9.jpg"
+      "src": "assets/img/m4-9.avif",
+      "srcset": "/assets/img/m4-9-rp-500.avif 500w, /assets/img/m4-9-rp-800.avif 800w, /assets/img/m4-9-rp-1080.avif 1080w, /assets/img/m4-9-rp-1600.avif 1600w, /assets/img/m4-9-rp-2200.avif 2200w, /assets/img/m4-9.avif 2560w"
     },
     {
-      "src": "assets/img/m4-10.jpg"
+      "src": "assets/img/m4-10.avif",
+      "srcset": "/assets/img/m4-10-rp-500.avif 500w, /assets/img/m4-10-rp-800.avif 800w, /assets/img/m4-10-rp-1080.avif 1080w, /assets/img/m4-10-rp-1600.avif 1600w, /assets/img/m4-10-rp-2200.avif 2200w, /assets/img/m4-10.avif 2560w"
     }
   ]
 }
